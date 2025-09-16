@@ -57,7 +57,7 @@ export default function Dashboard() {
   { key: "subjects", label: "Subjects" },
   { key: "Raport", label: "Raport" },
   { key: "repo", label: "Repository" },
-  { key: "Assasmen", label: "asesmen" },
+  { key: "Assasmen", label: "Asesmen" },
   ];
 
   return (
